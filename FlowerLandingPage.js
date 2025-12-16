@@ -6,6 +6,32 @@ export default function FlowerlandingPage() {
     <ScrollView style={styles.container}>
       {/* Header Section */}
       <View style={styles.header}>
+      <View style={styles.imageContainer}>
+        <Image source={{uri: 'https://www.flowerrworld.com/send-flowers-online'}}
+        style= {styles.image1}>
+        </Image>
+   </View>
+   <View style={styles.searchContainer}>
+    <TextInput
+        style={styles.textInput}
+        placeholder='Search for flowers...'/>
+   </View>
+   <View>
+    <View  style={styles.featuredSection}>
+        <Text style={styles.sectionTitle}> 
+        Featured Flower</Text>
+        <ScrollView horizontal showsHorizontalScrollIndicator={false}>
+            <View style={styles.flowerCard}>
+               <Image
+               source={{uri: 'https://www.gardenia.net/guide/beautiful-flowers-that-will-transform-your-garden'}}
+                style={styles.flowerImage}/>
+                <Text style={styles.flowerTitle}> WhiteBase</Text>
+            </View>
+            
+
+        </ScrollView>
+    </View>
+   </View>
         <Text style={styles.headerText}>Blooming Flowers</Text>
         <Text style={styles.subHeaderText}>Fresh and Beautiful Flowers Delivered to Your Doorstep</Text>
       </View>      
