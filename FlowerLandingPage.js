@@ -87,7 +87,6 @@ export default function FlowerlandingPage() {
     </ScrollView>
   );
 }
-
 const styles = StyleSheet.create({
     container: {
       flex: 1,
@@ -116,6 +115,7 @@ const styles = StyleSheet.create({
     image: {
       width: '100%',
       height: 250,
+      resizeMode:'cover',
       borderRadius: 5,
     },
     searchContainer: {
@@ -139,6 +139,7 @@ const styles = StyleSheet.create({
       marginBottom: 5,
     },
     flowerCard: {
+        width:290,
       marginRight: 10,
       alignItems: 'center',
     },
@@ -164,6 +165,6 @@ const styles = StyleSheet.create({
     buttonText: {
       color: '#fff',
       fontWeight: 'bold',
-      fontSize:'30px'
+      fontSize:'30'
     },
   });
